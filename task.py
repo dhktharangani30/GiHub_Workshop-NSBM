@@ -48,7 +48,7 @@ def remove_task(task_id):
     tasks = load_tasks()
     original_count = len(tasks)
 
-    tasks = [t for t in tasks if t["id"] != task_id]
+ tasks = [{**t, "id": i+1} for i, t in enumerate([t for t in tasks if t["id"] != task_id])]
 
     if len(tasks) == original_count:
         print(f"Task {task_id} not found.")
