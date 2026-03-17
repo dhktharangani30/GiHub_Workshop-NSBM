@@ -24,7 +24,7 @@ def run():
 
     while True:
         try:
-            user_input = input("Enter command: ").strip()
+    user_input = input("TaskManager> ").strip()
         except (KeyboardInterrupt, EOFError):
             print("\nGoodbye!")
             break
